@@ -6,4 +6,5 @@ https://docs.google.com/spreadsheets/d/1uocdNl0-kpcoglNzRrM3HVcfVsphV824BTOGXwzA
 
 Moodle
 https://moodle.gru.ifsp.edu.br/login/index.php
-
+Nome breve do curso no moodle: BD2 - ADS
+Número de identificação do curso: 291569
