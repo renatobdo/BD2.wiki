@@ -3,3 +3,7 @@ Sejam bem vindos à disciplina de banco de dados 2 do IFSP câmpus Guarulhos. Ne
 Plano de aulas
 
 https://docs.google.com/spreadsheets/d/1uocdNl0-kpcoglNzRrM3HVcfVsphV824BTOGXwzAOPg/edit?usp=sharing
+
+Moodle
+https://moodle.gru.ifsp.edu.br/login/index.php
+
